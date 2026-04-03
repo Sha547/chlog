@@ -1,0 +1,12 @@
+[package]
+name = "chlog"
+version = "0.1.0"
+edition = "2021"
+description = "A zero-config changelog generator from git commits"
+license = "MIT"
+repository = "https://github.com/yourusername/chlog"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+regex = "1"
+chrono = "0.4"
